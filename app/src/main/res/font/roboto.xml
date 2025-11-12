@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<font-family xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Regular (обычное начертание, вес 400) -->
+    <font
+        app:fontProviderAuthority="com.google.android.gms.fonts"
+        app:fontProviderPackage="com.google.android.gms"
+        app:fontProviderQuery="name=Roboto&amp;weight=400"
+        app:fontStyle="normal"
+        app:fontWeight="400"
+        app:fontProviderCerts="@array/com_google_android_gms_fonts_certs" />
+
+    <!-- Bold (жирное начертание, вес 700) -->
+    <font
+        app:fontProviderAuthority="com.google.android.gms.fonts"
+        app:fontProviderPackage="com.google.android.gms"
+        app:fontProviderQuery="name=Roboto&amp;weight=700"
+        app:fontStyle="normal"
+        app:fontWeight="700"
+        app:fontProviderCerts="@array/com_google_android_gms_fonts_certs" />
+
+    <!-- Italic (курсивное начертание, вес 400) -->
+    <font
+        app:fontProviderAuthority="com.google.android.gms.fonts"
+        app:fontProviderPackage="com.google.android.gms"
+        app:fontProviderQuery="name=Roboto&amp;weight=400&amp;italic=1"
+        app:fontStyle="italic"
+        app:fontWeight="400"
+        app:fontProviderCerts="@array/com_google_android_gms_fonts_certs" />
+
+    <!-- Light (светлое начертание, вес 300) - пример -->
+    <font
+        app:fontProviderAuthority="com.google.android.gms.fonts"
+        app:fontProviderPackage="com.google.android.gms"
+        app:fontProviderQuery="name=Roboto&amp;weight=300"
+        app:fontStyle="normal"
+        app:fontWeight="300"
+        app:fontProviderCerts="@array/com_google_android_gms_fonts_certs" />
+
+</font-family>

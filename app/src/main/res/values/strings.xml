@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">DPK Workspace</string>
+    <string name="dwsp_logo">DWSP Logo</string>
+
+    <string name="login_title">С возвращением!</string>
+    <string name="login_subtitle">впервые здесь?</string>
+    <string name="login_subtitle_link"><u>создайте аккаунт</u></string>
+
+    <string name="login_uname_hint">логин</string>
+    <string name="login_pssw_hint">пароль</string>
+
+
+    <string name="key_check_title">Добро пожаловать!</string>
+    <string name="key_check_subtitle">уже есть аккаунт?</string>
+    <string name="key_check_subtitle_link"><u>войти</u></string>
+
+    <string name="key_check_hint">введите ключ приглашения</string>
+
+    <string name="register_title">Приветствуем</string>
+
+    <string name="register_uname_hint">логин</string>
+    <string name="register_pssw_hint">пароль</string>
+
+</resources>
